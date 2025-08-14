@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": 1755163757310,
+      "name": "kethral",
+      "username": "Keth02",
+      "email": "keth02@gmail",
+      "address": "U.S.A"
+    },
+    {
+      "id": 1755164702622,
+      "name": "Ben",
+      "username": "Bengeogr00",
+      "email": "ben2@gmail.com",
+      "address": "Canada"
+    },
+    {
+      "id": 1755164767462,
+      "name": "Denien",
+      "username": "Den0",
+      "email": "ds@gmail.com",
+      "address": "Australia"
+    },
+    {
+      "id": 1755164838623,
+      "name": "Peter",
+      "username": "00Petervdd",
+      "email": "ptrsk02@gmail.com",
+      "address": "Uk"
+    },
+    {
+      "id": "Vvp_-gIEsoHQvFxIinL5h",
+      "name": "Sam",
+      "username": "Samjrackk",
+      "email": "samjrwack0022w@gmail.com",
+      "address": "India"
+    }
+  ]
+}
